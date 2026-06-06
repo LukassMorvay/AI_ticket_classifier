@@ -1,0 +1,27 @@
+[
+  {
+    "id": "TKT-001",
+    "title": "Production deployment failed - payment service down",
+    "body": "Deployment of payment-service v2.4.1 failed at 14:32 UTC. Container health checks are failing, pods are in CrashLoopBackOff state. Payment processing is completely unavailable. Approximately 2,000 customers are unable to complete transactions. Revenue impact estimated at $50,000/hour."
+  },
+  {
+    "id": "TKT-002",
+    "title": "Application response times degraded",
+    "body": "Over the last 2 hours the customer portal has been noticeably slow. Page load times have increased from an average of 800ms to around 6 seconds. No errors are being thrown. Several customers have submitted complaints via support chat. The issue seems to affect the dashboard and reporting pages most."
+  },
+  {
+    "id": "TKT-003",
+    "title": "New employee cannot access internal HR system",
+    "body": "John Smith (john.smith@company.com) joined the company on Monday and still cannot log into the HR portal. He gets an 'Account not found' error. His manager has already submitted the onboarding form last week. No SLA breach yet but employee is blocked from completing mandatory training."
+  },
+  {
+    "id": "TKT-004",
+    "title": "Disk usage alert - database server at 91%",
+    "body": "Monitoring alert triggered: disk usage on db-prod-01 has reached 91%. Historical growth rate suggests the disk will be full within 18 hours if no action is taken. Database performance is normal for now. WAL logs and old backups are the primary consumers. Automated cleanup job failed last night with a permissions error."
+  },
+  {
+    "id": "TKT-005",
+    "title": "Recurring nightly batch job occasionally skipping records",
+    "body": "The end-of-day reconciliation batch job has been skipping between 5 and 20 records on random nights over the past two weeks. The issue is not consistent and no errors appear in logs. The skipped records are manually patched each morning by the ops team. Root cause is unknown. No immediate business impact but audit trail is incomplete."
+  }
+]

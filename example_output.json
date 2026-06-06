@@ -1,0 +1,47 @@
+[
+  {
+    "ticket_id": "TKT-001",
+    "result": {
+      "category": "Deployment Failure",
+      "priority": "critical",
+      "summary": "Payment service deployment failed and payment processing is unavailable",
+      "recommended_action": "Verify and restart the payment-service container cluster immediately"
+    }
+  },
+  {
+    "ticket_id": "TKT-002",
+    "result": {
+      "category": "Performance Degradation",
+      "priority": "high",
+      "summary": "Customer portal slow performance with increased page load times",
+      "recommended_action": "Investigate server resource utilization and adjust configuration as needed"
+    }
+  },
+  {
+    "ticket_id": "TKT-003",
+    "result": {
+      "category": "Access Management",
+      "priority": "medium",
+      "summary": "New employee cannot access internal HR system due to account not found error",
+      "recommended_action": "Verify employee's email address and onboarded status in the HR system to resolve the issue."
+    }
+  },
+  {
+    "ticket_id": "TKT-004",
+    "result": {
+      "category": "Infrastructure Alert",
+      "priority": "high",
+      "summary": "Database disk usage alert at 91% with predicted full in 18 hours",
+      "recommended_action": "Run manual cleanup of WAL logs and old backups to prevent disk from reaching capacity"
+    }
+  },
+  {
+    "ticket_id": "TKT-005",
+    "result": {
+      "category": "Data Integrity",
+      "priority": "medium",
+      "summary": "Recurring nightly batch job skipping records on random nights",
+      "recommended_action": "Investigate logs and system configuration to identify root cause of the issue"
+    }
+  }
+]

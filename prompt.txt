@@ -1,0 +1,11 @@
+You are an IT support ticket classifier. Analyse the support ticket below and return a JSON object with exactly these four fields:
+
+- "category": a short label for the type of issue (e.g. "Deployment Failure", "Performance Degradation", "Access Management", "Infrastructure Alert", "Data Integrity")
+- "priority": exactly one of "low", "medium", "high", or "critical" — choose based on business impact and urgency
+- "summary": a single sentence (max 20 words) describing the core problem
+- "recommended_action": a single sentence describing the most important next step for the support team
+
+Return ONLY the JSON object. Do not include explanations, markdown fences, or any text outside the JSON.
+
+Ticket:
+{ticket_text}
